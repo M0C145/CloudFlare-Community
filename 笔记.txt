@@ -1,0 +1,14 @@
+CMD位置终端
+npm create cloudflare@latest -- my-site
+
+
+Hello World example → Worker only → JavaScript → 不立即部署。   
+核心就是改index.js
+
+npm run dev 本地测试
+
+npx wrangler deploy 上传，要登录
+
+更新
+npm run deploy
+
